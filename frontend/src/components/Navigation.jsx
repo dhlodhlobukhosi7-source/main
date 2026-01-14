@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Phone, Mail } from 'lucide-react';
+import { Menu, X, Phone, Mail, Facebook, Twitter, Linkedin, Instagram } from 'lucide-react';
 import { Button } from './ui/button';
+import { ThemeToggle } from './ThemeToggle';
 import gsap from 'gsap';
 
 export const Navigation = () => {
@@ -32,6 +33,13 @@ export const Navigation = () => {
     { path: '/contact', label: 'Contact' }
   ];
 
+  const socialLinks = [
+    { icon: Facebook, href: 'https://facebook.com', label: 'Facebook' },
+    { icon: Twitter, href: 'https://twitter.com', label: 'Twitter' },
+    { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
+    { icon: Instagram, href: 'https://instagram.com', label: 'Instagram' }
+  ];
+
   return (
     <>
       {/* Top Bar */}
@@ -47,8 +55,27 @@ export const Navigation = () => {
               <span className="hidden md:inline">info@imperiuspetrolim.co.za</span>
             </a>
           </div>
-          <div className="text-muted-foreground">
-            <span className="hidden sm:inline">At your service</span>
+          <div className="flex items-center gap-4">
+            {/* Social Media Links */}
+            <div className="hidden sm:flex items-center gap-2">
+              {socialLinks.map((social) => {
+                const Icon = social.icon;
+                return (
+                  <a
+                    key={social.label}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-muted-foreground hover:text-primary transition-colors p-1"
+                    aria-label={social.label}
+                  >
+                    <Icon className="w-4 h-4" />
+                  </a>
+                );
+              })}
+            </div>
+            {/* Theme Toggle */}
+            <ThemeToggle />
           </div>
         </div>
       </div>
@@ -151,6 +178,24 @@ export const Navigation = () => {
                   Get Quote
                 </Button>
               </Link>
+              {/* Social Links in Mobile Menu */}
+              <div className="flex items-center justify-center gap-4 pt-4 border-t border-border">
+                {socialLinks.map((social) => {
+                  const Icon = social.icon;
+                  return (
+                    <a
+                      key={social.label}
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-muted-foreground hover:text-primary transition-colors p-2"
+                      aria-label={social.label}
+                    >
+                      <Icon className="w-5 h-5" />
+                    </a>
+                  );
+                })}
+              </div>
             </div>
           </div>
         )}
