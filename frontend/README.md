@@ -70,7 +70,8 @@ A modern, industrial-themed multi-page website for Imperius Petrolium, a bulk pe
 - Sticky navigation with scroll effects
 - Mobile-responsive hamburger menu
 - Active page indicators
-- Top bar with contact info
+- Top bar with contact info and social media links
+- Dark/Light theme toggle
 - Smooth transitions
 
 #### Design System
