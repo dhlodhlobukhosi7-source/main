@@ -41,6 +41,10 @@ A modern, industrial-themed multi-page website for Imperius Petrolium, a bulk pe
    - Business hours
    - Form validation with success notifications
 
+### NEW Features ✨
+- **Dark/Light Mode Toggle**: Smooth theme switching with localStorage persistence
+- **Social Media Integration**: Facebook, Twitter, LinkedIn, Instagram links in header with hover effects
+
 ### Technical Features
 
 #### Hero Slider
