@@ -227,27 +227,33 @@ frontend:
 
   - task: "Theme Toggle (Dark/Light Mode) Testing"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/frontend/src/components/ThemeToggle.jsx"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "testing"
         comment: "NEW FEATURE - Need to test theme toggle button (moon/sun icon) in header top right, verify switching between dark/light modes, background/text color changes, theme persistence in localStorage, functionality across all pages"
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED - Theme toggle working perfectly! Sun/moon icon button located in top right header, smooth transitions between dark (black #0D0D0D background) and light (white #FFFFFF background) modes, text colors adjust properly for readability, theme preference persists in localStorage ('imperius-theme' key), functionality works across all pages (Home, About, Services, Contact), mobile view compatible. Theme persistence verified after page reload."
 
   - task: "Social Media Links in Header Testing"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/frontend/src/components/Navigation.jsx"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "testing"
         comment: "NEW FEATURE - Need to test social media icons (Facebook, Twitter, LinkedIn, Instagram) in top bar, verify hover effects (orange color), links open in new tab, visibility in desktop/mobile views, presence in mobile menu"
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED - Social media links working excellently! All 4 platforms (Facebook, Twitter, LinkedIn, Instagram) visible in desktop top bar, perfect hover effects changing from gray (rgb(166,166,166)) to orange (rgb(212,95,17)), all links open in new tab (target='_blank'), icons properly displayed in mobile menu when hamburger menu opened, responsive design working on both desktop (1920x1080) and mobile (390x844) viewports."
 
 metadata:
   created_by: "testing_agent"
