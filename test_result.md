@@ -268,3 +268,5 @@ agent_communication:
     message: "Starting comprehensive testing of Imperius Petroleum website. Will test all pages, navigation, forms, animations, and responsive design on desktop viewport (1920x1080)."
   - agent: "testing"
     message: "✅ COMPREHENSIVE TESTING COMPLETED SUCCESSFULLY! All 8 tasks passed with flying colors. The Imperius Petroleum website is fully functional with excellent user experience. Key highlights: Hero slider with 4 slides auto-playing, all navigation working, contact form submitting with success toast, mobile menu functional, Google Maps integration working, GSAP animations smooth, responsive design excellent. No critical issues found. Website ready for production use."
+  - agent: "testing"
+    message: "NEW FEATURES DETECTED: Starting testing of newly added Theme Toggle (Dark/Light Mode) and Social Media Links in Header. Will test theme switching functionality, localStorage persistence, social media hover effects, and mobile responsiveness on both desktop (1920x1080) and mobile (390x844) viewports."
