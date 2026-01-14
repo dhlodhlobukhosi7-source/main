@@ -262,12 +262,10 @@ metadata:
   run_ui: true
 
 test_plan:
-  current_focus:
-    - "Theme Toggle (Dark/Light Mode) Testing"
-    - "Social Media Links in Header Testing"
+  current_focus: []
   stuck_tasks: []
   test_all: false
-  test_priority: "high_first"
+  test_priority: "completed"
 
 agent_communication:
   - agent: "testing"
