@@ -193,6 +193,8 @@ All functionality has been comprehensively tested and verified:
 - ✅ Image loading
 - ✅ Hover effects
 - ✅ Google Maps integration
+- ✅ **Dark/Light theme toggle** (NEW)
+- ✅ **Social media links** (NEW)
 
 ## 🎯 Key Features Summary
 
