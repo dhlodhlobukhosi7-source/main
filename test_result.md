@@ -225,6 +225,30 @@ frontend:
         agent: "testing"
         comment: "✅ PASSED - Stats section working perfectly: 4 stats cards displaying (15+ Years Experience, 500+ Happy Clients, 50M+ Liters Delivered, 99% On-Time Delivery), GSAP scroll animations triggering correctly, hover effects working."
 
+  - task: "Theme Toggle (Dark/Light Mode) Testing"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/ThemeToggle.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "NEW FEATURE - Need to test theme toggle button (moon/sun icon) in header top right, verify switching between dark/light modes, background/text color changes, theme persistence in localStorage, functionality across all pages"
+
+  - task: "Social Media Links in Header Testing"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/Navigation.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "NEW FEATURE - Need to test social media icons (Facebook, Twitter, LinkedIn, Instagram) in top bar, verify hover effects (orange color), links open in new tab, visibility in desktop/mobile views, presence in mobile menu"
+
 metadata:
   created_by: "testing_agent"
   version: "1.0"
