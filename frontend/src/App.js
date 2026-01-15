@@ -3,6 +3,7 @@ import { Navigation } from './components/Navigation';
 import { Footer } from './components/Footer';
 import { ThemeProvider } from './components/ThemeProvider';
 import { WhatsAppButton } from './components/WhatsAppButton';
+import { MobileBottomNav } from './components/MobileBottomNav';
 import { Toaster } from './components/ui/sonner';
 import Home from './pages/Home';
 import About from './pages/About';
@@ -16,7 +17,7 @@ function App() {
       <div className="App min-h-screen flex flex-col">
         <BrowserRouter>
           <Navigation />
-          <main className="flex-grow">
+          <main className="flex-grow mobile-content-padding">
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/about" element={<About />} />
@@ -26,6 +27,7 @@ function App() {
             </Routes>
           </main>
           <Footer />
+          <MobileBottomNav />
           <WhatsAppButton />
         </BrowserRouter>
         <Toaster position="top-right" richColors />
