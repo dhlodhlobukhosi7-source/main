@@ -86,17 +86,17 @@ export const StatsSection = () => {
                 </div>
 
                 {/* Value */}
-                <div className="text-4xl sm:text-5xl font-display font-bold text-white mb-2">
+                <div className="text-4xl sm:text-5xl font-display font-bold text-foreground dark:text-white mb-2">
                   {stat.value}
                 </div>
 
                 {/* Label */}
-                <div className="text-base sm:text-lg font-semibold text-white mb-1">
+                <div className="text-base sm:text-lg font-semibold text-foreground dark:text-white mb-1">
                   {stat.label}
                 </div>
 
                 {/* Description */}
-                <div className="text-sm text-white/80">
+                <div className="text-sm text-muted-foreground dark:text-white/80">
                   {stat.description}
                 </div>
 

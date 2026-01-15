@@ -14,25 +14,25 @@ import 'swiper/css/navigation';
 
 const slides = [
   {
-    image: 'https://images.unsplash.com/photo-1578356058390-f58c575337a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwxfHxwZXRyb2xldW18ZW58MHx8fHwxNzY4MzgyMjE2fDA&ixlib=rb-4.1.0&q=85',
+    image: 'https://images.pexels.com/photos/10407684/pexels-photo-10407684.jpeg',
     title: 'Leading Petroleum Supplier',
     subtitle: 'Quality bulk petroleum products across South Africa',
     cta: 'Our Services'
   },
   {
-    image: 'https://images.unsplash.com/photo-1516199423456-1f1e91b06f25?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwyfHxwZXRyb2xldW18ZW58MHx8fHwxNzY4MzgyMjE2fDA&ixlib=rb-4.1.0&q=85',
+    image: 'https://images.pexels.com/photos/6767962/pexels-photo-6767962.jpeg',
     title: 'Powering Industries',
     subtitle: 'Reliable fuel solutions for mining, transport & industrial operations',
     cta: 'Get Started'
   },
   {
-    image: 'https://images.unsplash.com/photo-1635553122864-f5e8876d57af?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHw0fHxmdWVsJTIwdGFua3N8ZW58MHx8fHwxNzY4MzgyMjIzfDA&ixlib=rb-4.1.0&q=85',
+    image: 'https://images.unsplash.com/photo-1566221857770-508d35ee6220',
     title: 'Trusted Distribution',
     subtitle: 'Efficient delivery & storage solutions for bulk petroleum products',
     cta: 'Learn More'
   },
   {
-    image: 'https://images.unsplash.com/photo-1694090709409-78b1175a54a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwdHJ1Y2tzfGVufDB8fHx8MTc2ODM4MjIzMHww&ixlib=rb-4.1.0&q=85',
+    image: 'https://images.pexels.com/photos/10396411/pexels-photo-10396411.jpeg',
     title: 'On-Time Delivery',
     subtitle: 'Professional logistics ensuring your operations never stop',
     cta: 'Contact Us'
