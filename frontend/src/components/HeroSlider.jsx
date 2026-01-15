@@ -97,7 +97,7 @@ export const HeroSlider = () => {
               />
               
               {/* Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-background/40" />
+              <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/80 to-background/60" />
               
               {/* Content */}
               <div className="relative h-full container mx-auto px-4 flex items-center">
