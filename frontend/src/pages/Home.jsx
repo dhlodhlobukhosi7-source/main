@@ -1,9 +1,12 @@
 import { useEffect, useRef } from 'react';
 import { HeroSlider } from '../components/HeroSlider';
 import { StatsSection } from '../components/StatsSection';
+import { IndustryCarousel } from '../components/IndustryCarousel';
+import { TestimonialsSection } from '../components/TestimonialsSection';
+import { ServiceScroller } from '../components/ServiceScroller';
 import { Link } from 'react-router-dom';
 import { Button } from '../components/ui/button';
-import { Droplet, Flame, Fuel, Target, Shield, Zap, ArrowRight, CheckCircle } from 'lucide-react';
+import { Droplet, Flame, Fuel, Target, Shield, Zap, ArrowRight } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
