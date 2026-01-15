@@ -18,21 +18,24 @@ const services = [
     title: 'Bulk Diesel',
     description: 'High quality Diesel 50ppm with low sulphur content',
     link: '/services/diesel',
-    gradient: 'from-orange-600/20 to-orange-400/20'
+    gradient: 'from-orange-600/20 to-orange-400/20',
+    image: 'https://images.unsplash.com/photo-1646836724029-61037aed37fb'
   },
   {
     icon: Droplet,
     title: 'Bulk Paraffin',
     description: 'Sasol quality illuminating paraffin',
     link: '/services/paraffin',
-    gradient: 'from-blue-600/20 to-blue-400/20'
+    gradient: 'from-blue-600/20 to-blue-400/20',
+    image: 'https://images.unsplash.com/photo-1679392537256-80537b91b02d'
   },
   {
     icon: Fuel,
     title: 'Bulk Petrol',
     description: 'Unleaded 93 & 95 octane fuel',
     link: '/services/petrol',
-    gradient: 'from-green-600/20 to-green-400/20'
+    gradient: 'from-green-600/20 to-green-400/20',
+    image: 'https://images.unsplash.com/photo-1638425637198-f4ebe6ef341a'
   }
 ];
 
