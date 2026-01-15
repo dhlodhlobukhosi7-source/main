@@ -216,9 +216,24 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Values Section */}
-      <section ref={valuesRef} className="py-16 sm:py-24">
-        <div className="container mx-auto px-4">
+      {/* Continuous Service Scroller */}
+      <ServiceScroller />
+
+      {/* Values Section with Background Image */}
+      <section 
+        ref={valuesRef} 
+        className="py-16 sm:py-24 relative overflow-hidden"
+        style={{
+          backgroundImage: 'url(https://images.unsplash.com/photo-1516937941344-00b4e0337589)',
+          backgroundAttachment: 'fixed',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center'
+        }}
+      >
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-background/95 dark:bg-background/90" />
+        
+        <div className="container mx-auto px-4 relative z-10">
           {/* Section Header */}
           <div className="text-center mb-12 sm:mb-16">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-foreground mb-4">
@@ -234,7 +249,7 @@ export default function Home() {
             {values.map((value, index) => {
               const Icon = value.icon;
               return (
-                <div key={index} className="value-card bg-card border border-card-border rounded-xl p-8">
+                <div key={index} className="value-card bg-card/80 dark:bg-card/90 backdrop-blur-sm border border-card-border rounded-xl p-8 hover:shadow-glow transition-all duration-300">
                   <div className="mb-6">
                     <Icon className="w-12 h-12 text-primary" />
                   </div>
@@ -251,35 +266,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Target Market Section */}
-      <section ref={targetsRef} className="py-16 sm:py-24 bg-secondary">
-        <div className="container mx-auto px-4">
-          {/* Section Header */}
-          <div className="text-center mb-12 sm:mb-16">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-foreground mb-4">
-              Who We Serve
-            </h2>
-            <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto">
-              Providing fuel solutions across diverse industries
-            </p>
-          </div>
+      {/* Testimonials Section */}
+      <TestimonialsSection />
 
-          {/* Target Grid */}
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 max-w-4xl mx-auto">
-            {targets.map((target, index) => (
-              <div
-                key={index}
-                className="target-item bg-card border border-card-border rounded-lg p-6 flex items-center justify-center text-center hover:border-primary/50 hover:shadow-glow transition-all duration-300 group cursor-pointer"
-              >
-                <div className="flex flex-col items-center gap-3">
-                  <CheckCircle className="w-6 h-6 text-primary group-hover:scale-110 transition-transform" />
-                  <span className="text-sm sm:text-base font-semibold text-foreground">{target}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* Industries We Serve Carousel */}
+      <IndustryCarousel />
 
       {/* CTA Section */}
       <section className="py-16 sm:py-24 relative overflow-hidden">
