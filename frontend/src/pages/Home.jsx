@@ -54,15 +54,6 @@ const values = [
   }
 ];
 
-const targets = [
-  'Diesel Depots',
-  'Mining Operations',
-  'Retailers',
-  'Commercial Fleet',
-  'Farming Communities',
-  'Industrial Generators'
-];
-
 export default function Home() {
   const servicesRef = useRef(null);
   const valuesRef = useRef(null);
