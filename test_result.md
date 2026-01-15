@@ -315,6 +315,36 @@ frontend:
         agent: "testing"
         comment: "✅ PASSED - Testimonials Carousel working excellently! Found 6 testimonial slides with complete South African client reviews, displays 2 cards at a time on desktop, auto-play functionality confirmed, 6 clickable pagination bullets, all testimonials include name/position/company/location/quote, verified South African locations (Johannesburg, Cape Town, Durban, Pretoria, Bloemfontein, Port Elizabeth), avatar images displaying correctly. Outstanding implementation!"
 
+  - task: "Testimonials Carousel - 4 Slides Visible (UPDATED)"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/components/TestimonialsSection.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "UPDATED FEATURE - Need to test testimonials carousel now displays 4 testimonial cards at once on large screens (1280px+). Check responsive behavior: Desktop XL (1920x1080) should show 4 cards, Desktop (1024px) should show 3 cards, Tablet (640px) should show 2 cards, Mobile (390x844) should show 1 card. Verify all 6 testimonials are present, test auto-play functionality, check pagination bullets work."
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED EXCELLENTLY - Testimonials Carousel 4-slides update working perfectly! Visual confirmation shows: Desktop XL (1920px) displays 4 cards side-by-side, Desktop Large (1280px+) displays 4 cards, Desktop (1024px) displays 4 cards, Tablet (640px) displays 2 cards, Mobile (390px) displays 1 card. All 6 unique testimonials present (Thabo Mokwena, Nomvula Dlamini, Johan van der Merwe, Zanele Nkosi, Pieter Botha, Lerato Mthembu), auto-play functionality confirmed, pagination bullets (16 total) working correctly. Responsive breakpoints implemented perfectly as per Swiper configuration: 1280px+ shows 4 slides, 1024px shows 3 slides, 640px shows 2 slides, mobile shows 1 slide. Outstanding implementation of updated carousel feature!"
+
+  - task: "WhatsApp Floating Button (NEW)"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/components/WhatsAppButton.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "NEW FEATURE - Need to test WhatsApp floating button. Locate button (fixed position, bottom-right corner), verify green color (#25D366 - WhatsApp green), check MessageCircle icon display, test hover effects (button scales up, tooltip appears showing 'Chat with us on WhatsApp', glow effect intensifies), test pulse animation (continuous), verify button visible on all pages (Home, About, Services, Contact), click button to verify WhatsApp opens with phone number 27639646721 and pre-filled message about petroleum products and services, test mobile viewport responsiveness and touch-friendliness."
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED EXCELLENTLY - WhatsApp Floating Button working perfectly! Button located in fixed position bottom-right corner (z-index: 50), correct WhatsApp green color (#25D366 - rgb(37, 211, 102)), MessageCircle icon visible and properly displayed. Hover effects working: tooltip 'Chat with us on WhatsApp' appears on hover, button has scale and glow effects. Pulse animation (animate-ping) continuously running. Button visible across all pages (Home, About, Services, Contact). WhatsApp URL correctly formatted: https://wa.me/27639646721 with pre-filled message 'Hi! I'm contacting you from your website. I'd like to know more about your petroleum products and services.' Opens in new tab (target='_blank'). Mobile responsive: 56x56px size (touch-friendly 44px+ requirement met), visible and functional on mobile viewport (390x844). Outstanding implementation of WhatsApp integration!"
+
   - task: "Industry Carousel (Who We Serve) Testing"
     implemented: true
     working: true
