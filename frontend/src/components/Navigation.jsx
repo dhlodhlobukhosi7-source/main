@@ -43,9 +43,9 @@ export const Navigation = () => {
   return (
     <>
       {/* Top Bar */}
-      <div className="bg-secondary border-b border-border">
+      <div className="bg-[hsl(var(--top-bar-bg))] border-b border-border">
         <div className="container mx-auto px-4 py-2 flex justify-between items-center text-sm">
-          <div className="flex items-center gap-4 text-muted-foreground">
+          <div className="flex items-center gap-4 text-[hsl(var(--top-bar-fg))]">
             <a href="tel:0639646721" className="flex items-center gap-2 hover:text-primary transition-colors">
               <Phone className="w-4 h-4" />
               <span className="hidden sm:inline">063 964 6721</span>
@@ -66,7 +66,7 @@ export const Navigation = () => {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-muted-foreground hover:text-primary transition-colors p-1"
+                    className="text-[hsl(var(--top-bar-fg))] hover:text-primary transition-colors p-1"
                     aria-label={social.label}
                   >
                     <Icon className="w-4 h-4" />
