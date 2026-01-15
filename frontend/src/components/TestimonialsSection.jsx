@@ -104,10 +104,10 @@ export const TestimonialsSection = () => {
         </div>
 
         {/* Testimonials Carousel */}
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <Swiper
             modules={[Autoplay, Pagination]}
-            spaceBetween={30}
+            spaceBetween={20}
             slidesPerView={1}
             speed={800}
             autoplay={{
@@ -121,46 +121,50 @@ export const TestimonialsSection = () => {
             }}
             loop={true}
             breakpoints={{
-              768: {
+              640: {
                 slidesPerView: 2,
                 spaceBetween: 20,
               },
               1024: {
-                slidesPerView: 2,
-                spaceBetween: 30,
+                slidesPerView: 3,
+                spaceBetween: 20,
+              },
+              1280: {
+                slidesPerView: 4,
+                spaceBetween: 20,
               },
             }}
             className="testimonials-carousel pb-12"
           >
             {testimonials.map((testimonial, index) => (
               <SwiperSlide key={index}>
-                <div className="bg-card border border-card-border rounded-xl p-6 sm:p-8 hover:shadow-glow transition-all duration-300 h-full flex flex-col">
+                <div className="bg-card border border-card-border rounded-xl p-6 hover:shadow-glow transition-all duration-300 h-full flex flex-col">
                   {/* Quote Icon */}
                   <div className="mb-4">
-                    <Quote className="w-10 h-10 text-primary" />
+                    <Quote className="w-8 h-8 text-primary" />
                   </div>
 
                   {/* Quote Text */}
-                  <p className="text-sm sm:text-base text-foreground leading-relaxed mb-6 flex-grow italic">
+                  <p className="text-sm text-foreground leading-relaxed mb-6 flex-grow italic">
                     "{testimonial.quote}"
                   </p>
 
                   {/* Author Info */}
-                  <div className="flex items-center gap-4 pt-4 border-t border-border">
+                  <div className="flex items-center gap-3 pt-4 border-t border-border">
                     <img
                       src={testimonial.avatar}
                       alt={testimonial.name}
-                      className="w-12 h-12 rounded-full border-2 border-primary"
+                      className="w-10 h-10 rounded-full border-2 border-primary flex-shrink-0"
                     />
-                    <div>
-                      <h4 className="text-base font-display font-bold text-foreground">
+                    <div className="min-w-0">
+                      <h4 className="text-sm font-display font-bold text-foreground truncate">
                         {testimonial.name}
                       </h4>
-                      <p className="text-sm text-muted-foreground">
+                      <p className="text-xs text-muted-foreground truncate">
                         {testimonial.position}
                       </p>
-                      <p className="text-xs text-muted-foreground">
-                        {testimonial.company} • {testimonial.location}
+                      <p className="text-xs text-muted-foreground truncate">
+                        {testimonial.company}
                       </p>
                     </div>
                   </div>
