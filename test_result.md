@@ -120,6 +120,21 @@ frontend:
         agent: "testing"
         comment: "✅ PASSED - All home page sections working perfectly: Hero slider with 4 slides auto-playing, stats section with 4 cards, services section with 3 cards, values section with 3 cards, target market with 6 items, all CTA buttons functional. GSAP animations trigger correctly on scroll."
 
+  - task: "Core Services with Images Testing"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/pages/Home.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "UPDATED FEATURE - Need to test Core Services section with new images: Service cards structure (3 cards), images display (fuel nozzle, paraffin lantern, gas station), image overlay effects (gradient overlay, icon badges), hover effects (image zoom, card scale, shadow glow), responsive design, content integrity"
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED EXCELLENTLY - Core Services with Images working perfectly! All 3 service cards (Bulk Diesel, Bulk Paraffin, Bulk Petrol) display correctly with professional petroleum-related images. Images load properly with h-48 height, gradient overlays present, icon badges in top-right corners with correct colors (orange for diesel, blue for paraffin, green for petrol). All hover effects working: image zoom (scale-110), card scale (scale-105), shadow glow, Learn More arrow movement. Responsive design verified on mobile (390x844) - cards stack vertically. Content integrity maintained: correct titles, descriptions, Learn More links navigate to services page. Outstanding implementation of enhanced Core Services section!"
+
   - task: "About Page Testing"
     implemented: true
     working: true
