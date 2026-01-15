@@ -322,10 +322,15 @@ metadata:
   run_ui: true
 
 test_plan:
-  current_focus: []
+  current_focus:
+    - "Service Scroller (Continuous Horizontal Scroll) Testing"
+    - "Values Section with Fixed Background Image Testing"
+    - "Testimonials Carousel Testing"
+    - "Industry Carousel (Who We Serve) Testing"
+    - "Footer Developer Credit Testing"
   stuck_tasks: []
   test_all: false
-  test_priority: "completed"
+  test_priority: "high_first"
 
 agent_communication:
   - agent: "testing"
@@ -336,3 +341,5 @@ agent_communication:
     message: "NEW FEATURES DETECTED: Starting testing of newly added Theme Toggle (Dark/Light Mode) and Social Media Links in Header. Will test theme switching functionality, localStorage persistence, social media hover effects, and mobile responsiveness on both desktop (1920x1080) and mobile (390x844) viewports."
   - agent: "testing"
     message: "✅ NEW FEATURES TESTING COMPLETED SUCCESSFULLY! Both Theme Toggle and Social Media Links working perfectly. Theme toggle provides smooth transitions between dark/light modes with proper color adjustments and localStorage persistence. Social media icons (Facebook, Twitter, LinkedIn, Instagram) display correctly with orange hover effects and open in new tabs. All features work across desktop and mobile viewports. No critical issues found. All 10 tasks now passing!"
+  - agent: "testing"
+    message: "NEW ENHANCED FEATURES DETECTED: Starting comprehensive testing of 5 new enhanced homepage features: Service Scroller (continuous horizontal scroll), Values Section with Fixed Background Image, Testimonials Carousel with South African clients, Industry Carousel (Who We Serve), and Footer Developer Credit. Will test all animations, carousels, auto-play functionality, responsive design, and interactive elements on desktop (1920x1080) viewport."
