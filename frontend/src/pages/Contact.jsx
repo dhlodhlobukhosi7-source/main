@@ -110,14 +110,15 @@ export default function Contact() {
             alt="Contact hero"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-background/70" />
+          {/* Dark overlay for both themes */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/70 to-black/60" />
         </div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl contact-hero">
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white mb-6 leading-tight">
               Get in Touch
             </h1>
-            <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed">
+            <p className="text-lg sm:text-xl text-white/90 leading-relaxed">
               Ready to discuss your petroleum supply needs? Contact us today for a competitive quote
             </p>
           </div>
