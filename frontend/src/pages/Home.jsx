@@ -19,7 +19,7 @@ const services = [
     description: 'High quality Diesel 50ppm with low sulphur content',
     link: '/services/diesel',
     gradient: 'from-orange-600/20 to-orange-400/20',
-    image: 'https://images.unsplash.com/photo-1646836724029-61037aed37fb'
+    image: 'https://images.unsplash.com/photo-1638425637198-f4ebe6ef341a'
   },
   {
     icon: Droplet,
@@ -35,7 +35,7 @@ const services = [
     description: 'Unleaded 93 & 95 octane fuel',
     link: '/services/petrol',
     gradient: 'from-green-600/20 to-green-400/20',
-    image: 'https://images.unsplash.com/photo-1638425637198-f4ebe6ef341a'
+    image: 'https://images.unsplash.com/photo-1646836724029-61037aed37fb'
   }
 ];
 
