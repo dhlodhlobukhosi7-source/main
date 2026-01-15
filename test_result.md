@@ -255,6 +255,66 @@ frontend:
         agent: "testing"
         comment: "✅ PASSED - Social media links working excellently! All 4 platforms (Facebook, Twitter, LinkedIn, Instagram) visible in desktop top bar, perfect hover effects changing from gray (rgb(166,166,166)) to orange (rgb(212,95,17)), all links open in new tab (target='_blank'), icons properly displayed in mobile menu when hamburger menu opened, responsive design working on both desktop (1920x1080) and mobile (390x844) viewports."
 
+  - task: "Service Scroller (Continuous Horizontal Scroll) Testing"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/ServiceScroller.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "NEW ENHANCED FEATURE - Need to test continuous horizontal scrolling section between Services and Values. Verify it displays service badges/pills with icons, auto-scrolls continuously from right to left, loops seamlessly without gaps, has gradient fade effects on edges, includes all services: Diesel, Paraffin, Petrol, Delivery, Quality, 24/7, etc."
+
+  - task: "Values Section with Fixed Background Image Testing"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/Home.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "NEW ENHANCED FEATURE - Need to test Values section (3 cards: Honesty, Sustainable Practices, Innovation). Verify background image is visible behind section, scroll up/down to confirm background image has parallax/fixed effect (background-attachment: fixed), check overlay makes text readable, verify cards have backdrop-blur effect, test hover effects on value cards (should glow)."
+
+  - task: "Testimonials Carousel Testing"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/TestimonialsSection.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "NEW ENHANCED FEATURE - Need to test testimonials section with South African client reviews. Verify testimonials carousel displays 2 cards at a time on desktop, check auto-play functionality (slides change automatically), test pagination bullets (clickable), verify all testimonials include: name, position, company, location, quote, confirm South African locations (Johannesburg, Cape Town, Durban, Pretoria, etc.), check avatar images display correctly."
+
+  - task: "Industry Carousel (Who We Serve) Testing"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/IndustryCarousel.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "NEW ENHANCED FEATURE - Need to test 'Industries We Serve' carousel section. Verify carousel displays 3 cards at a time on desktop, check auto-play and manual navigation (arrows), verify all 6 industries have images: Mining, Commercial Fleet, Industrial, Diesel Depots, Farming, Retailers, test hover effects on cards (scale, shadow glow), check pagination bullets work, verify each card shows industry name and description."
+
+  - task: "Footer Developer Credit Testing"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/Footer.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "NEW ENHANCED FEATURE - Need to test footer developer credit. Scroll to bottom footer, verify 'Developed by Infinity End Concepts' appears, check link to https://infinityendconcepts.co.za, test link opens in new tab, verify responsive layout (copyright left, credit right on desktop)."
+
 metadata:
   created_by: "testing_agent"
   version: "1.0"
