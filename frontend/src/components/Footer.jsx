@@ -106,9 +106,20 @@ export const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-border mt-8 pt-8 text-center">
-          <p className="text-sm text-muted-foreground">
+        <div className="border-t border-border mt-8 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+          <p className="text-sm text-muted-foreground text-center sm:text-left">
             © {new Date().getFullYear()} Imperius Petrolium. All rights reserved.
+          </p>
+          <p className="text-sm text-muted-foreground text-center sm:text-right">
+            Developed by{' '}
+            <a 
+              href="https://infinityendconcepts.co.za" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-primary hover:text-primary-glow transition-colors font-semibold"
+            >
+              Infinity End Concepts
+            </a>
           </p>
         </div>
       </div>
