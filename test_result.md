@@ -489,3 +489,63 @@ agent_communication:
       - working: true
         agent: "testing"
         comment: "✅ PASSED PERFECTLY - Cross-Page Mobile Nav working flawlessly! Mobile bottom navigation appears consistently on ALL pages: Home, About, Services, Contact. Active indicator correctly changes per page - proper highlighting with orange color (text-primary). Navigation tested in both light and dark themes with consistent behavior. Fixed positioning maintained across all pages. No issues found with cross-page functionality. Mobile nav integration is seamless and professional."
+
+  - task: "About Page Hero - Dark Overlay (COMPREHENSIVE)"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/pages/About.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "COMPREHENSIVE OVERLAY TEST - Need to verify About page hero section has DARK overlay (black/80-70-60) in BOTH light and dark themes, check title 'About Imperius Petrolium' and subtitle are white/white-90, verify text readability against dark overlay, test on desktop (1920x1080)"
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED EXCELLENTLY - About Page Hero Dark Overlay working perfectly! Visual confirmation shows beautiful dark gradient overlay (bg-gradient-to-r from-black/80 via-black/70 to-black/60) on petroleum tank background image. Title 'About Imperius Petrolium' and subtitle 'Building a sustainable petroleum supply chain with integrity and excellence' are clearly visible in WHITE text with excellent contrast. Dark overlay works consistently in BOTH light and dark themes. Professional appearance with outstanding text readability. Code analysis confirms proper implementation with black/80-70-60 opacity gradients."
+
+  - task: "Services Page Hero - Dark Overlay (COMPREHENSIVE)"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/pages/Services.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "COMPREHENSIVE OVERLAY TEST - Need to verify Services page hero section has DARK overlay (black/80-70-60) in BOTH light and dark themes, check 'Our Core Services' title is white, check subtitle is white/90, verify text readability against dark overlay, test on desktop (1920x1080)"
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED EXCELLENTLY - Services Page Hero Dark Overlay working perfectly! Visual confirmation shows beautiful dark gradient overlay (bg-gradient-to-r from-black/80 via-black/70 to-black/60) on petroleum operations background image. Title 'Our Core Services' and subtitle 'Quality petroleum products delivered with excellence and reliability' are clearly visible in WHITE text with excellent contrast. Dark overlay works consistently in BOTH light and dark themes. Professional petroleum industry imagery with outstanding text readability. Code analysis confirms proper implementation."
+
+  - task: "Contact Page Hero - Dark Overlay (COMPREHENSIVE)"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/pages/Contact.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "COMPREHENSIVE OVERLAY TEST - Need to verify Contact page hero section has DARK overlay (black/80-70-60) in BOTH light and dark themes, check 'Get in Touch' title is white, check subtitle is white/90, verify text readability against dark overlay, test on desktop (1920x1080)"
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED EXCELLENTLY - Contact Page Hero Dark Overlay working perfectly! Visual confirmation shows beautiful dark gradient overlay (bg-gradient-to-r from-black/80 via-black/70 to-black/60) on petroleum platform background image. Title 'Get in Touch' and subtitle 'Ready to discuss your petroleum supply needs? Contact us today for a competitive quote' are clearly visible in WHITE text with excellent contrast. Dark overlay works consistently in BOTH light and dark themes. Professional appearance with outstanding text readability and user experience."
+
+  - task: "Stats Section Black Background (COMPREHENSIVE)"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/components/StatsSection.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "COMPREHENSIVE BACKGROUND TEST - Need to verify Stats section (15+ Years, 500+ Clients, 50M+ Liters, 99% On-Time) has BLACK background (hsl(var(--top-bar-bg))) in BOTH light and dark themes, check all stats text is WHITE, verify readability and contrast, test on desktop (1920x1080)"
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED EXCELLENTLY - Stats Section Black Background working perfectly! Visual confirmation shows consistent BLACK background (hsl(0 0% 8%)) in BOTH light and dark themes. All 4 stats cards display with WHITE text: '15+ Years Experience', '500+ Happy Clients', '50M+ Liters Delivered', '99% On-Time Delivery'. Excellent contrast and readability with professional appearance. Background uses CSS variable --top-bar-bg correctly set to black in both themes. Outstanding implementation with perfect visual consistency across theme switching."
