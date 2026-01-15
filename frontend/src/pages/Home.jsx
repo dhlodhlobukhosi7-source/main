@@ -170,28 +170,40 @@ export default function Home() {
               const Icon = service.icon;
               return (
                 <Link key={index} to={service.link}>
-                  <div className="service-card group h-full bg-card border border-card-border rounded-xl p-8 hover:shadow-glow transition-all duration-300 hover:scale-105 hover:border-primary/50 cursor-pointer">
-                    {/* Icon */}
-                    <div className="mb-6">
-                      <div className={`inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br ${service.gradient} rounded-xl group-hover:scale-110 transition-transform duration-300`}>
-                        <Icon className="w-8 h-8 text-primary" />
+                  <div className="service-card group h-full bg-card border border-card-border rounded-xl overflow-hidden hover:shadow-glow transition-all duration-300 hover:scale-105 hover:border-primary/50 cursor-pointer">
+                    {/* Image */}
+                    <div className="relative h-48 overflow-hidden">
+                      <img
+                        src={service.image}
+                        alt={service.title}
+                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                      />
+                      <div className="absolute inset-0 bg-gradient-overlay opacity-40 group-hover:opacity-60 transition-opacity" />
+                      {/* Icon Overlay */}
+                      <div className="absolute top-4 right-4">
+                        <div className={`inline-flex items-center justify-center w-12 h-12 bg-gradient-to-br ${service.gradient} backdrop-blur-sm rounded-xl border border-white/20`}>
+                          <Icon className="w-6 h-6 text-primary" />
+                        </div>
                       </div>
                     </div>
 
-                    {/* Title */}
-                    <h3 className="text-xl sm:text-2xl font-display font-bold text-foreground mb-3 group-hover:text-primary transition-colors">
-                      {service.title}
-                    </h3>
+                    {/* Content */}
+                    <div className="p-8">
+                      {/* Title */}
+                      <h3 className="text-xl sm:text-2xl font-display font-bold text-foreground mb-3 group-hover:text-primary transition-colors">
+                        {service.title}
+                      </h3>
 
-                    {/* Description */}
-                    <p className="text-sm sm:text-base text-muted-foreground mb-6 leading-relaxed">
-                      {service.description}
-                    </p>
+                      {/* Description */}
+                      <p className="text-sm sm:text-base text-muted-foreground mb-6 leading-relaxed">
+                        {service.description}
+                      </p>
 
-                    {/* Learn More Link */}
-                    <div className="flex items-center text-primary font-semibold group-hover:gap-2 transition-all">
-                      Learn More
-                      <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                      {/* Learn More Link */}
+                      <div className="flex items-center text-primary font-semibold group-hover:gap-2 transition-all">
+                        Learn More
+                        <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                      </div>
                     </div>
                   </div>
                 </Link>
