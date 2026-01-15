@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Navigation } from './components/Navigation';
 import { Footer } from './components/Footer';
 import { ThemeProvider } from './components/ThemeProvider';
+import { WhatsAppButton } from './components/WhatsAppButton';
 import { Toaster } from './components/ui/sonner';
 import Home from './pages/Home';
 import About from './pages/About';
@@ -25,6 +26,7 @@ function App() {
             </Routes>
           </main>
           <Footer />
+          <WhatsAppButton />
         </BrowserRouter>
         <Toaster position="top-right" richColors />
       </div>
