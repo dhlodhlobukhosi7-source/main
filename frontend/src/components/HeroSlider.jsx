@@ -96,8 +96,8 @@ export const HeroSlider = () => {
                 style={{ backgroundImage: `url(${slide.image})` }}
               />
               
-              {/* Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/80 to-background/60" />
+              {/* Dark Overlay - Always dark for both themes */}
+              <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/70 to-black/50" />
               
               {/* Content */}
               <div className="relative h-full container mx-auto px-4 flex items-center">
@@ -110,12 +110,12 @@ export const HeroSlider = () => {
                   </div>
                   
                   {/* Title */}
-                  <h1 className="hero-title text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-display font-bold text-foreground mb-4 sm:mb-6 leading-tight">
+                  <h1 className="hero-title text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-display font-bold text-white mb-4 sm:mb-6 leading-tight">
                     {slide.title}
                   </h1>
                   
                   {/* Subtitle */}
-                  <p className="hero-subtitle text-lg sm:text-xl lg:text-2xl text-muted-foreground mb-8 sm:mb-10 max-w-2xl leading-relaxed">
+                  <p className="hero-subtitle text-lg sm:text-xl lg:text-2xl text-white/90 mb-8 sm:mb-10 max-w-2xl leading-relaxed">
                     {slide.subtitle}
                   </p>
                   
@@ -134,7 +134,7 @@ export const HeroSlider = () => {
                       <Button
                         size="lg"
                         variant="outline"
-                        className="border-primary/50 text-foreground hover:bg-primary/10 hover:border-primary transition-all duration-300 text-base sm:text-lg px-8"
+                        className="border-white/50 text-white hover:bg-white/10 hover:border-white transition-all duration-300 text-base sm:text-lg px-8"
                       >
                         Get Quote
                       </Button>

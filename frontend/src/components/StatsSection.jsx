@@ -62,7 +62,7 @@ export const StatsSection = () => {
   }, []);
 
   return (
-    <section ref={sectionRef} className="py-16 sm:py-20 bg-secondary relative overflow-hidden">
+    <section ref={sectionRef} className="py-16 sm:py-20 bg-[hsl(var(--top-bar-bg))] relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-0 right-0 w-96 h-96 bg-primary rounded-full filter blur-3xl" />
@@ -86,17 +86,17 @@ export const StatsSection = () => {
                 </div>
 
                 {/* Value */}
-                <div className="text-4xl sm:text-5xl font-display font-bold text-foreground mb-2">
+                <div className="text-4xl sm:text-5xl font-display font-bold text-white mb-2">
                   {stat.value}
                 </div>
 
                 {/* Label */}
-                <div className="text-base sm:text-lg font-semibold text-foreground mb-1">
+                <div className="text-base sm:text-lg font-semibold text-white mb-1">
                   {stat.label}
                 </div>
 
                 {/* Description */}
-                <div className="text-sm text-muted-foreground">
+                <div className="text-sm text-white/80">
                   {stat.description}
                 </div>
 
