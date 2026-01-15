@@ -382,10 +382,12 @@ metadata:
   run_ui: true
 
 test_plan:
-  current_focus: []
-  stuck_tasks: []
+  current_focus:
+    - "Light Theme - Darker Slider Overlay (UPDATED)"
+  stuck_tasks:
+    - "Light Theme - Darker Slider Overlay (UPDATED)"
   test_all: false
-  test_priority: "completed"
+  test_priority: "high_first"
 
 agent_communication:
   - agent: "testing"
