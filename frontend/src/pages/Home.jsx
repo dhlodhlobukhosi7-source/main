@@ -278,25 +278,35 @@ export default function Home() {
       {/* Industries We Serve Carousel */}
       <IndustryCarousel />
 
-      {/* CTA Section */}
-      <section className="py-16 sm:py-24 relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-primary opacity-10" />
+      {/* CTA Section with Orange Background and Fixed Image */}
+      <section 
+        className="py-16 sm:py-24 relative overflow-hidden"
+        style={{
+          backgroundImage: 'url(https://images.unsplash.com/photo-1516937941344-00b4e0337589)',
+          backgroundAttachment: 'fixed',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center'
+        }}
+      >
+        {/* Orange overlay */}
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/85 to-primary/90" />
+        
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-foreground mb-6">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mb-6">
               Ready to Power Your Operations?
             </h2>
-            <p className="text-base sm:text-lg text-muted-foreground mb-8">
+            <p className="text-base sm:text-lg text-white/90 mb-8">
               Get in touch with us today for a competitive quote on bulk petroleum products
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to="/contact">
-                <Button size="lg" className="bg-gradient-primary hover:shadow-glow transition-all duration-300 text-base sm:text-lg px-8 w-full sm:w-auto">
+                <Button size="lg" className="bg-white text-primary hover:bg-white/90 hover:shadow-2xl transition-all duration-300 text-base sm:text-lg px-8 w-full sm:w-auto font-bold">
                   Get Quote
                 </Button>
               </Link>
               <Link to="/services">
-                <Button size="lg" variant="outline" className="border-primary/50 text-foreground hover:bg-primary/10 hover:border-primary transition-all duration-300 text-base sm:text-lg px-8 w-full sm:w-auto">
+                <Button size="lg" variant="outline" className="border-white/50 text-white hover:bg-white/10 hover:border-white transition-all duration-300 text-base sm:text-lg px-8 w-full sm:w-auto">
                   View Services
                 </Button>
               </Link>
