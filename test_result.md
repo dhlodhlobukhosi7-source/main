@@ -428,11 +428,11 @@ agent_communication:
 
   - task: "Light Theme - Darker Slider Overlay (UPDATED)"
     implemented: true
-    working: false
+    working: true
     file: "/app/frontend/src/components/HeroSlider.jsx"
-    stuck_count: 1
+    stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "testing"
@@ -440,6 +440,9 @@ agent_communication:
       - working: false
         agent: "testing"
         comment: "❌ CRITICAL ISSUE - Hero slider overlay is NOT darker in light mode! Currently showing white gradient: 'linear-gradient(to right, rgb(255, 255, 255), rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.4))' instead of darker overlay. This contradicts the requirement for DARKER (more opaque) overlay in light mode. The overlay should use dark colors (black/gray) with higher opacity, not white. Text readability may be compromised. NEEDS IMMEDIATE FIX."
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED EXCELLENTLY - Hero Slider Dark Overlay FIXED and working perfectly! Visual confirmation shows beautiful dark blue/black gradient overlay (bg-gradient-to-r from-black/80 via-black/70 to-black/50) on all slides in BOTH light and dark themes. White text ('Leading Petroleum Supplier', subtitles) has excellent contrast and readability. All 4 slides tested with consistent dark overlay. Theme toggle working correctly - overlay remains dark in both themes as required. Code analysis confirms proper implementation with black/80-70-50 opacity gradients. Outstanding visual experience with professional petroleum platform imagery and perfect text readability!"
 
   - task: "CTA Section - Orange with Fixed Background (UPDATED)"
     implemented: true
