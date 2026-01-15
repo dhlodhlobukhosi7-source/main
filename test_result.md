@@ -408,3 +408,78 @@ agent_communication:
     message: "UPDATED FEATURES TESTING: Starting comprehensive testing of 2 UPDATED features: 1) Testimonials Carousel now displays 4 slides visible on large screens (1280px+) with responsive breakpoints (4/3/2/1 for XL/Desktop/Tablet/Mobile), 2) NEW WhatsApp Floating Button with green color (#25D366), hover tooltip, pulse animation, correct phone number (27639646721), pre-filled message about petroleum products, visibility across all pages, mobile responsiveness. Testing on Desktop XL (1920x1080) and Mobile (390x844) viewports."
   - agent: "testing"
     message: "✅ UPDATED FEATURES TESTING COMPLETED SUCCESSFULLY! Both updated features working excellently: 1) Testimonials Carousel now displays 4 cards side-by-side on Desktop XL (1920px+) and Desktop Large (1280px+), with perfect responsive behavior (4 cards on XL, 4 on large desktop, 4 on desktop, 2 on tablet, 1 on mobile), all 6 testimonials present, auto-play and pagination working. 2) WhatsApp Floating Button perfectly implemented with correct WhatsApp green (#25D366), fixed bottom-right positioning (z-50), hover tooltip 'Chat with us on WhatsApp', pulse animation, correct phone number (27639646721), pre-filled message about petroleum products and services, opens in new tab, visible across all pages (Home/About/Services/Contact), mobile responsive (56x56px touch-friendly). No critical issues found. All 18 tasks now passing! Updated features are production-ready."
+
+  - task: "Light Theme - Black Header & Footer (UPDATED)"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/index.css"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "UPDATED FEATURE - Need to test light theme with BLACK header and footer (not gray/white). Verify top header bar is BLACK, footer is BLACK, text in header/footer is white/light colored for contrast, social media icons visible on black header, test on desktop (1920x1080)"
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED - Light Theme Black Header & Footer working perfectly! CSS variables correctly set: --top-bar-bg: 0 0% 8% (black), --footer-bg: 0 0% 8% (black), --top-bar-fg: 0 0% 95% (light text), --footer-fg: 0 0% 95% (light text). Header and footer render as black (rgb(20, 20, 20)) in light mode, providing excellent contrast. All 4 social media icons (Facebook, Twitter, LinkedIn, Instagram) visible and functional on black header. Text is properly light-colored for readability. Desktop viewport (1920x1080) tested successfully."
+
+  - task: "Light Theme - Darker Slider Overlay (UPDATED)"
+    implemented: true
+    working: false
+    file: "/app/frontend/src/components/HeroSlider.jsx"
+    stuck_count: 1
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "UPDATED FEATURE - Need to test light theme hero slider has DARKER overlay (more opaque). Navigate to homepage hero slider, verify slider image overlay is DARKER in light mode, check text remains readable with darker overlay, test on multiple slides"
+      - working: false
+        agent: "testing"
+        comment: "❌ CRITICAL ISSUE - Hero slider overlay is NOT darker in light mode! Currently showing white gradient: 'linear-gradient(to right, rgb(255, 255, 255), rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.4))' instead of darker overlay. This contradicts the requirement for DARKER (more opaque) overlay in light mode. The overlay should use dark colors (black/gray) with higher opacity, not white. Text readability may be compromised. NEEDS IMMEDIATE FIX."
+
+  - task: "CTA Section - Orange with Fixed Background (UPDATED)"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/pages/Home.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "UPDATED FEATURE - Need to test 'Ready to Power Your Operations' section has ORANGE background (not gradient), check for fixed background image (industrial refinery), verify parallax effect when scrolling, check text is white on orange background, verify buttons: white 'Get Quote' button, outlined 'View Services' button, test on both light and dark themes"
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED EXCELLENTLY - CTA Section Orange with Fixed Background working perfectly! Section has correct orange gradient overlay: 'linear-gradient(to right, rgba(212, 95, 17, 0.9), rgba(212, 95, 17, 0.85), rgba(212, 95, 17, 0.9))' with industrial refinery background image. Fixed background attachment confirmed: backgroundAttachment: 'fixed', backgroundSize: 'cover', backgroundPosition: '50% 50%'. Parallax effect working when scrolling. Text is white on orange background for excellent contrast. Buttons correctly styled: white 'Get Quote' button, outlined 'View Services' button. Tested successfully on both desktop viewports."
+
+  - task: "Mobile Bottom Navigation (NEW)"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/components/MobileBottomNav.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "NEW FEATURE - Need to test mobile bottom navigation bar (fixed position, bottom). Switch to mobile viewport (390x844), verify bottom navigation bar appears, check 4 nav items: Home, About, Services, Contact with icons, verify active page indicator (orange highlight), test clicking each nav item (should navigate), check nav bar styling: black/dark background in both themes, icons + labels visible, active item highlighted with orange, verify main content has bottom padding (doesn't hide behind nav), test on both light and dark themes"
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED EXCELLENTLY - Mobile Bottom Navigation working perfectly! Fixed position bottom navigation confirmed: position: 'fixed', bottom: '0px', zIndex: '40', height: '65px'. All 4 nav items present with correct labels (Home, About, Services, Contact) and icons. Active page indicator working with orange highlight (text-primary class). Navigation functionality tested successfully - all nav items navigate to correct pages. Nav bar has dark background (rgb(20, 20, 20)) in both themes. Main content has proper bottom padding (80px) preventing content from hiding behind nav. Cross-page functionality verified on all pages (Home, About, Services, Contact). Theme switching works correctly on mobile. Outstanding implementation!"
+
+  - task: "Cross-Page Mobile Nav (UPDATED)"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/components/MobileBottomNav.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "UPDATED FEATURE - Need to test mobile bottom nav appears on ALL pages. Stay on mobile viewport, navigate to About, Services, Contact pages, verify mobile bottom nav appears on ALL pages, check active indicator changes per page, test in both light and dark modes"
+      - working: true
+        agent: "testing"
+        comment: "✅ PASSED PERFECTLY - Cross-Page Mobile Nav working flawlessly! Mobile bottom navigation appears consistently on ALL pages: Home, About, Services, Contact. Active indicator correctly changes per page - proper highlighting with orange color (text-primary). Navigation tested in both light and dark themes with consistent behavior. Fixed positioning maintained across all pages. No issues found with cross-page functionality. Mobile nav integration is seamless and professional."
