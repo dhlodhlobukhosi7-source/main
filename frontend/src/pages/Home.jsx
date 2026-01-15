@@ -66,7 +66,6 @@ const targets = [
 export default function Home() {
   const servicesRef = useRef(null);
   const valuesRef = useRef(null);
-  const targetsRef = useRef(null);
 
   useEffect(() => {
     // Animate services
